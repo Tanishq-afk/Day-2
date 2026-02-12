@@ -1,0 +1,7 @@
+h1 {
+    color: orange; /* Lowest priority */
+}
+
+p {
+    font-size: 20px;
+}

@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>HTML Tags Practice</title>
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Internal CSS -->
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            background-color: #f4f4f4;
+        }
+
+        h1 {
+            color: blue; /* Will be overridden by inline */
+            font-size: 36px;
+            margin-bottom: 10px;
+        }
+
+        h3 {
+            color: darkgreen;
+            margin-top: 20px;
+        }
+
+        p {
+            font-size: 18px;
+            color: #333;
+            margin: 10px 0;
+        }
+
+        ul, ol {
+            margin-left: 20px;
+        }
+
+        table {
+            margin-top: 10px;
+            border-collapse: collapse;
+            background-color: white;
+        }
+
+        th, td {
+            padding: 8px;
+        }
+
+        div {
+            margin-top: 10px;
+            padding: 10px;
+            background-color: #e0e0e0;
+        }
+
+        span {
+            color: red;
+            font-weight: bold;
+        }
+
+        a {
+            text-decoration: none;
+            color: black;
+            font-size: 18px;
+        }
+
+        a:hover {
+            color: white;
+            background-color: blue;
+            padding: 5px;
+            border-radius: 5px;
+        }
+
+        img {
+            margin-top: 10px;
+            border-radius: 10px;
+        }
+
+        form {
+            margin-top: 15px;
+            padding: 20px;
+            background-color: white;
+            border: 2px solid #444;
+            border-radius: 10px;
+        }
+
+        input {
+            padding: 6px;
+            margin: 5px 0;
+            border: 1px solid gray;
+            border-radius: 5px;
+            background-color: #f9f9f9;
+        }
+
+        input[type="submit"] {
+            background-color: green;
+            color: white;
+            border: none;
+            padding: 8px 15px;
+        }
+
+        input[type="submit"]:hover {
+            background-color: darkgreen;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Inline CSS (Highest Priority) -->
+    <h1 style="color: purple;">Heading Level 1</h1>
+    <h2>Heading Level 2</h2>
+    <h3>Heading Level 3</h3>
+    <h4>Heading Level 4</h4>
+    <h5>Heading Level 5</h5>
+    <h6>Heading Level 6</h6>
+
+    <p>
+        This is a paragraph tag used to display textual content in HTML.
+        HTML helps in structuring web pages.
+    </p>
+
+    <h3>Unordered List</h3>
+    <ul>
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>JavaScript</li>
+    </ul>
+
+    <h3>Ordered List</h3>
+    <ol>
+        <li>Learn HTML</li>
+        <li>Practice HTML Tags</li>
+        <li>Build Web Pages</li>
+    </ol>
+
+    <h3>Table</h3>
+    <table border="1">
+        <tr>
+            <th>Name</th>
+            <th>Role</th>
+        </tr>
+        <tr>
+            <td>Tanishq</td>
+            <td>Intern</td>
+        </tr>
+        <tr>
+            <td>Jyoti</td>
+            <td>Mentor</td>
+        </tr>
+    </table>
+
+    <h3>Div and Span</h3>
+    <div>
+        This is a div element.
+        <span>This is a span inside div.</span>
+    </div>
+
+    <h3>Anchor Tag</h3>
+    <a href="https://www.w3schools.com" target="_blank">Visit W3Schools</a>
+
+    <h3>Image</h3>
+    <img src="https://www.w3schools.com/images/w3schools_green.jpg" 
+         alt="W3Schools Logo" width="200">
+
+    <h3>Form</h3>
+    <form>
+        <label>Name:</label><br>
+        <input type="text"><br><br>
+
+        <label>Email:</label><br>
+        <input type="email"><br><br>
+
+        <label>Password:</label><br>
+        <input type="password"><br><br>
+
+        <label>Gender:</label><br>
+        <input type="radio" name="gender"> Male
+        <input type="radio" name="gender"> Female<br><br>
+
+        <label>Skills:</label><br>
+        <input type="checkbox"> HTML
+        <input type="checkbox"> CSS
+        <input type="checkbox"> JavaScript<br><br>
+
+        <input type="submit" value="Submit">
+    </form>
+
+</body>
+</html>
